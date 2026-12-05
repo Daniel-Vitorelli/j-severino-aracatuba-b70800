@@ -1,2 +1,3 @@
-# j-severino-aracatuba-b70800
-Oficina mecânica em Planalto, Araçatuba - site oficial
+# J. Severino Araçatuba
+
+Site gerado com dados publicos do Google Maps. Layout: Oficina.
